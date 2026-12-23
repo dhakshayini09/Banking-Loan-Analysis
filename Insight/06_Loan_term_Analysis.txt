@@ -1,0 +1,32 @@
+BANKING LOAN ANALYSIS – LOAN TERM ANALYSIS
+
+Total Applications: 614
+
+Loan Term Distribution:
+
+12 Months: 1
+36 Months: 2
+60 Months: 2
+84 Months: 4
+120 Months: 3
+180 Months: 44
+240 Months: 4
+300 Months: 13
+360 Months: 526
+480 Months: 15
+
+KEY INSIGHTS:
+
+1. The 360-month loan term has the highest
+   number of applications (526).
+
+2. Approximately 85.67% of applications
+   have a 360-month loan term.
+
+3. The 180-month term has 44 applications.
+
+4. The 12-month term has the lowest number
+   of applications, with only 1.
+
+5. Most applicants in this dataset selected
+   a 360-month loan term.

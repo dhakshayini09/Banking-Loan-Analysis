@@ -1,0 +1,14 @@
+BANKING LOAN ANALYSIS – OVERALL SUMMARY
+
+Total Loan Applications: 614
+Approved Applications: 422
+Rejected Applications: 192
+
+Approval Rate: 68.73%
+Rejection Rate: 31.27%
+
+Key Observation:
+Out of 614 loan applications, 422 applications
+were approved and 192 were rejected.
+
+The overall approval rate was 68.73%.

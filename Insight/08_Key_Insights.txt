@@ -1,0 +1,43 @@
+BANKING LOAN ANALYSIS
+FINAL KEY BUSINESS INSIGHTS
+
+1. OVERALL LOAN PERFORMANCE
+A total of 614 loan applications were analysed.
+422 applications were approved and 192 were rejected.
+The overall approval rate was 68.73%.
+
+2. CREDIT HISTORY
+Applicants with credit history 1 recorded an
+approval rate of 79.58%, the highest among
+the three credit history categories.
+
+3. EDUCATION
+Graduate applicants recorded a higher approval
+rate (70.83%) than non-graduate applicants (61.19%).
+
+4. PROPERTY AREA
+Semiurban applicants recorded the highest
+approval rate at 76.82%.
+
+5. APPLICANT INCOME
+Average applicant income was slightly higher
+among rejected applications than approved ones.
+
+6. LOAN TERM
+The 360-month loan term was the most common,
+accounting for 526 applications (85.67%).
+
+7. INCOME GROUP
+Low Income applicants recorded the highest
+approval rate at 69.54%.
+Medium Income applicants recorded 69.36%.
+High Income applicants recorded 66.43%.
+
+OVERALL CONCLUSION
+
+Credit history and property area showed noticeable
+differences in loan approval patterns.
+
+The analysis demonstrates how Python, MySQL,
+and Power BI can be used to transform banking
+loan data into meaningful business insights.
